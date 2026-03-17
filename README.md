@@ -226,20 +226,20 @@ Fallback response
 
 # Chat with Ticket ID
 
-![Chat with Ticket ID ](output_images\chat_with_ticket_details.png)
+![Chat with Ticket ID ](output_images/chat_with_ticket_details.png)
 
 
 # Chat with Query
 
-![Chat with Ticket ID ](output_images\customer_chat_without_ticket_info.png)
+![Chat with Ticket ID ](output_images/customer_chat_without_ticket_info.png)
 
 # Agent Evaluation
 
-![Chat with Ticket ID ](output_images\agent_evaluation.png)
+![Chat with Ticket ID ](output_images/agent_evaluation.png)
 
 # RAG Evaluation
 
-![Chat with Ticket ID ](output_images\rag_evaluation.png)
+![Chat with Ticket ID ](output_images/rag_evaluation.png)
 # Agent Evaluation
 
 The project includes a lightweight **evaluation framework** to test the full agent pipeline.
