@@ -1,0 +1,6 @@
+langchain
+langgraph
+langchain-openai
+chromadb
+tiktoken
+sentence-transformers

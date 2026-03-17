@@ -1,0 +1,12 @@
+[
+    {
+    "query": "Why did my payment fail?",
+    "ground_truth_answer": "Payment failures usually happen due to insufficient funds or bank rejection.",
+    "relevant_docs": [
+     "Payment failures may occur due to expired cards or insufficient funds.",
+     "Card declined errors usually indicate bank rejection.",
+     "Payment gateways sometimes reject transactions due to bank security checks."
+    ]
+   }
+
+]

@@ -1,0 +1,26 @@
+[
+    {
+      "query": "Why did my payment fail?",
+      "expected_route": "support",
+      "expected_keywords": ["payment", "bank", "card"],
+      "ground_truth": "Payment failures occur due to insufficient funds or bank rejection."
+    },
+    {
+      "query": "How long do refunds take?",
+      "expected_route": "support",
+      "expected_keywords": ["refund", "5", "7"],
+      "ground_truth": "Refunds take 5 to 7 business days."
+    },
+    {
+      "query": "Why is my account locked?",
+      "expected_route": "support",
+      "expected_keywords": ["account", "login", "attempts"],
+      "ground_truth": "Accounts are locked after multiple failed login attempts."
+    },
+    {
+      "query": "Hello, how are you?",
+      "expected_route": "generic",
+      "expected_keywords": ["help", "assist"],
+      "ground_truth": "Hello! How can I assist you today?"
+    }
+  ]
